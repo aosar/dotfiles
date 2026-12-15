@@ -1,0 +1,46 @@
+:root {
+  --toolbar-bgcolor: rgb(114, 15, 15) !important;
+  --tabpanel-background-color: white !important;
+  --toolbar-field-focus-border-color: rgba(255, 230, 91, 0.8) !important;
+}
+
+#PlacesToolbarItems .toolbarbutton-text {
+  color: white !important;
+}
+
+.tab-background {
+  border-radius: var(--tab-border-radius) var(--tab-border-radius) 0 0 !important;
+  margin-top: 1px !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 31px !important;
+}
+
+.tabbrowser-tab[selected=true] .tab-background,
+.tabbrowser-tab[multiselected=true] .tab-background {
+  background-color: var(--toolbar-bgcolor) !important;
+  background-image: var(--toolbar-bgimage) !important;
+}
+
+.tabbrowser-tab:not([selected="true"]) .tab-background {
+  background-color: rgb(177, 160, 177) !important;
+  mix-blend-mode: color !important;
+  opacity: 0.6 !important;
+}
+
+.tabbrowser-tab:not([selected="true"]):hover .tab-background {
+  background-color: var(--toolbar-bgcolor) !important;
+  opacity: 0.4 !important;
+}
+
+.tabbrowser-tab[multiselected=true]:not([selected=true]) .tab-background {
+  border-radius: var(--tab-border-radius) !important;
+  margin-top: 2px !important;
+  margin-bottom: 1px !important;
+  padding-bottom: 29px !important;
+}
+
+#navigator-toolbox {
+  background-image: url("spots.svg") !important;
+  background-position: top !important;
+  background-repeat: repeat !important;
+}
