@@ -1,7 +1,11 @@
 :root {
+  /* --toolbar-bgcolor: rgb(45, 29, 160) !important; */
+  /* --toolbar-bgcolor: rgb(29, 123, 160) !important; */
   --toolbar-bgcolor: rgb(114, 15, 15) !important;
+  /* maroon */
   --tabpanel-background-color: white !important;
   --toolbar-field-focus-border-color: rgba(255, 230, 91, 0.8) !important;
+  /* yellow-gold */
 }
 
 #PlacesToolbarItems .toolbarbutton-text {
@@ -22,7 +26,10 @@
 }
 
 .tabbrowser-tab:not([selected="true"]) .tab-background {
+  /* background-color: rgb(0, 217, 255) !important; */
+  /* background-color: var(--toolbar-bgcolor) !important; */
   background-color: rgb(177, 160, 177) !important;
+  /* light purple. imitate white */
   mix-blend-mode: color !important;
   opacity: 0.6 !important;
 }
@@ -43,4 +50,27 @@
   background-image: url("spots.svg") !important;
   background-position: top !important;
   background-repeat: repeat !important;
+  /* NOTE: DO NOT set this setting. it will fuck EVERYTHING up and you wont be able to see shit */
+  /* mix-blend-mode: color !important; */
 }
+
+/* new */
+#nav-bar {
+  background-color: var(--toolbar-bgcolor) !important;
+}
+
+.urlbar[focused] {
+  border: 1px solid var(----toolbar-field-focus-border-color) !important;
+  border-radius: .25em;
+}
+
+/* .tabbrowser-tab:not([selected="true"]) { */
+/* background-color: black !important; */
+/* background-color: orange !important; */
+/* background-color: turquoise !important; */
+/* opacity: 0.2 !important; */
+/* color: black !important; */
+/* color: chocolate !important; */
+/* mix-blend-mode: color !important; */
+/* color: lightskyblue !important; */
+/* } */
